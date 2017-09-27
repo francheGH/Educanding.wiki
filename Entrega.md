@@ -1,6 +1,6 @@
 Entregas del proyecto:
 * Entrevistas:
-  - [Primera entrevista](https://goo.gl/TyP6KQ)
+  - [Primera entrevista]()
   - [Segunda entrevista]()
 * Cuerpo de las entrevistas:
   - [Primera entrevista](https://drive.google.com/file/d/0Bx9wrgHbwF0kcV80WlA4TExOQ2M/view?usp=sharing)
