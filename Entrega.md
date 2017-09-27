@@ -3,7 +3,7 @@ Entregas del proyecto:
   - [Primera entrevista](https://goo.gl/fDeghh)
   - [Segunda entrevista]()
 * Cuerpo de las entrevistas:
-  - [Primera entrevista](https://drive.google.com/file/d/0Bx9wrgHbwF0kcV80WlA4TExOQ2M/view?usp=sharing)
+  - [Primera entrevista](https://goo.gl/TyP6KQ)
   - [Segunda entrevista](https://drive.google.com/file/d/0Bx9wrgHbwF0kcGRfeUFsUXlTMms/view?usp=sharing)
 * SRS:
   - [SRS 1.0](https://drive.google.com/file/d/0Bx9wrgHbwF0kODJnYUhrU2dwUkE/view?usp=sharing)
