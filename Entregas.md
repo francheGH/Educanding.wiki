@@ -8,4 +8,4 @@ Entregas del proyecto:
 * Diagrama UML:
   - [UML v1.0](https://goo.gl/umnUsY)
 * Plan de Gestión de Proyecto:
-  - [PGP]()
+  - [PGP](https://goo.gl/B8v69e)
