@@ -7,3 +7,5 @@ Entregas del proyecto:
   - [SRS v1.0.1](https://goo.gl/ppo7vp)
 * Diagrama UML:
   - [UML v1.0](https://goo.gl/umnUsY)
+* Plan de Gestión de Proyecto:
+  - [PGP]()
