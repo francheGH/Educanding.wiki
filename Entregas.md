@@ -1,6 +1,6 @@
 Entregas del proyecto:
 * Entrevistas:
-  - [Primera entrevista](https://goo.gl/fDeghh)
+  - [Primera entrevista](https://goo.gl/rbdrvG)
   - [Segunda entrevista](https://goo.gl/ofaHCK)
 * SRS:
   - [SRS v1.0](https://goo.gl/jhgCuu)
