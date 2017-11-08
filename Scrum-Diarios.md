@@ -3,4 +3,8 @@
 ### **Día 6/11/2017**
 Comenzamos con la creación del sistema de usuarios con una gema que nos ofrece diferentes funcionalidades para el manejo de usuarios. En este día, trabajamos en la integración de esta gema al proyecto. Todavía no nos familiarizamos con el lenguaje, pero seguimos avanzando. Entre mañana y pasado, asignaré las historias restantes conforme al progreso del proyecto.
 
-**Nos queda poca agua y comida, por favor tengan piedad de nosotros.**
+## **Sprint 2**
+
+### **Día 8/11/2017**
+Se asignaron las historias del Backlog a cada participante, en base a los criterios del Scrum Master. Se continuó
+con el desarrollo del proyecto, y como equipo tomamos la decision de no utilizar el comando scaffold para la creacion de los controladores. En cambio, haremos la creacion de forma manual.
