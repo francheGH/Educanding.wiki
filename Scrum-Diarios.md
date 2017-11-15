@@ -9,3 +9,6 @@ con el desarrollo del proyecto, y como equipo tomamos la decision de no utilizar
 
 ### **Día 14/11/2017**
 Se trabajaron en las correspondientes historias asignadas a cada uno. Logramos habilitar la demo en Heroku, que al principio nos dio un par de problemas, pero los resolvimos. Faltan crear la vista del listado de preguntas como la vista del detalle
+
+### **Día 15/11/2017**
+Terminamos la vista del listado de preguntas y la vista de la pregunta. Quedo la presentacion de la 1er demo lista. Hoy a las 14:00 presentaremos la 1er demo, esperamos buenos resultados.
