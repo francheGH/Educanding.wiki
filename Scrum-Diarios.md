@@ -6,3 +6,6 @@ Comenzamos con la creación del sistema de usuarios con una gema que nos ofrece 
 ### **Día 8/11/2017**
 Se asignaron las historias del Backlog a cada participante, en base a los criterios del Scrum Master. Se continuó
 con el desarrollo del proyecto, y como equipo tomamos la decision de no utilizar el comando scaffold para la creacion de los controladores. En cambio, haremos la creacion de forma manual.
+
+### **Día 14/11/2017**
+Se trabajaron en las correspondientes historias asignadas a cada uno. Logramos habilitar la demo en Heroku, que al principio nos dio un par de problemas, pero los resolvimos. Faltan crear la vista del listado de preguntas como la vista del detalle
