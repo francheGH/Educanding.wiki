@@ -11,4 +11,9 @@ con el desarrollo del proyecto, y como equipo tomamos la decision de no utilizar
 Se trabajaron en las correspondientes historias asignadas a cada uno. Logramos habilitar la demo en Heroku, que al principio nos dio un par de problemas, pero los resolvimos. Faltan crear la vista del listado de preguntas como la vista del detalle
 
 ### **Día 15/11/2017**
-Terminamos la vista del listado de preguntas y la vista de la pregunta. Quedo la presentacion de la 1er demo lista. Hoy a las 14:00 presentaremos la 1er demo, esperamos buenos resultados.
+Terminamos la vista del listado de preguntas y la vista de la pregunta. Quedo la presentación de la primer demo lista. Hoy a las 14:00 presentaremos la primer demo, esperamos buenos resultados.
+-----------------------------------------------------------------------------------
+## **Sprint 2**
+
+### **Día 16/11/2017**
+Se planificaron las historias del Backlog y se las asignaron a cada participante, teniendo en cuenta las historias pendientes del anterior sprint y el avance que vamos teniendo en el proyecto.
