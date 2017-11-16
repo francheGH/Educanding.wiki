@@ -12,7 +12,7 @@ Se trabajaron en las correspondientes historias asignadas a cada uno. Logramos h
 
 ### **Día 15/11/2017**
 Terminamos la vista del listado de preguntas y la vista de la pregunta. Quedo la presentación de la primer demo lista. Hoy a las 14:00 presentaremos la primer demo, esperamos buenos resultados.
------------------------------------------------------------------------------------
+
 ## **Sprint 2**
 
 ### **Día 16/11/2017**
