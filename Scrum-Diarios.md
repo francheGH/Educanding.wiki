@@ -17,3 +17,9 @@ Terminamos la vista del listado de preguntas y la vista de la pregunta. Quedo la
 
 ### **Día 16/11/2017**
 Se planificaron las historias del Backlog y se las asignaron a cada participante, teniendo en cuenta las historias pendientes del anterior sprint y el avance que vamos teniendo en el proyecto.
+
+### **Día 21/11/2017**
+Se trabajo en las vistas de la página, especialmente en las preguntas. También se agrego un fondo para la página de acuerdo a los colores pedidos por el cliente.
+
+### **Día 23/11/2017**
+Se trabajo en el registro y edición de las cuentas de usuario, especialmente en el dato de la facultad a la que pertenece el usuario. También se mejoraron las ventanas de avisos y error de la página.
