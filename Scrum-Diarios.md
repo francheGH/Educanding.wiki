@@ -23,3 +23,6 @@ Se trabajo en las vistas de la página, especialmente en las preguntas. También
 
 ### **Día 23/11/2017**
 Se trabajo en el registro y edición de las cuentas de usuario, especialmente en el dato de la facultad a la que pertenece el usuario. También se mejoraron las ventanas de avisos y error de la página.
+
+### **Día 25/11/2017**
+Hoy se trabajo en la creación y edición de las respuestas, y en la estructura de los comentarios de las preguntas y respuestas. También se trabajo en el listados de las preguntas con menos respuestas. Lo próxima a trabajar será el funcionamiento de los comentarios y los votos.
