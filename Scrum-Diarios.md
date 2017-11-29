@@ -26,3 +26,6 @@ Se trabajo en el registro y edición de las cuentas de usuario, especialmente en
 
 ### **Día 25/11/2017**
 Hoy se trabajo en la creación y edición de las respuestas, y en la estructura de los comentarios de las preguntas y respuestas. También se trabajo en el listados de las preguntas con menos respuestas. Lo próxima a trabajar será el funcionamiento de los comentarios y los votos.
+
+### **Día 28/11/2017**
+El día de hoy se implementación de los comentarios, de las preguntas y de las repuestas. Se mejoro el sistema de votos y puntos para los usuarios. Y se trabajo en la creación de las etiquetas.
