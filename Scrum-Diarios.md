@@ -34,3 +34,6 @@ El día de hoy se realizo la implementación de los comentarios, de las pregunta
 
 ### **Día 4/12/2017**
 Teniendo en cuenta retrasos de fuerza mayor, el equipo se ha dedicado principalmente a trabajar sobre las correcciones debidas de cada historia rechazada. Queda pendiente la asignación de las historias restantes para este nuevo sprint.
+
+### **Día 6/12/2017**
+Se avanzo en la planificación de las historias y se asignaron entre el equipo. Continua el pulido de historias heredadas y se comenzó a trabajar sobre las facultades y sus acciones asociadas.
