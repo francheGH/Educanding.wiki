@@ -40,3 +40,6 @@ Se avanzó en la planificación de las historias y se asignaron entre el equipo.
 
 ### **Día 9/12/2017**
 Las vistas de creación/edición/listado de facultades y etiquetas fueron implementadas. También se hicieron fixes menores de funcionalidad. El buscador aún requiere de más tiempo pero también fue iniciado su desarrollo.
+
+### **Día 11/12/2017**
+Continua el desarrollo del buscador. Hoy se comienza a trabajar sobre los perfiles públicos de los usuarios y el panel del administrador (permisos). Se prevee una merma en la productividad de hoy debido a factores externos.
